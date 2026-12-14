@@ -1,0 +1,14 @@
+BROADSide — FLATTENED PROJECT
+
+All original subfolders have been removed. Original paths are encoded in filenames using double underscores (__).
+Examples:
+  src__App.tsx                 was src/App.tsx
+  src__game__threeEngine.ts    was src/game/threeEngine.ts
+  server__gameEngine.ts        was server/gameEngine.ts
+  public__icon.svg             was public/icon.svg
+
+The source imports and Vite configuration have been updated for the flat layout.
+Keep every file together in the repository root. Do not create folders for these files.
+
+Cloud build: Codemagic reads codemagic.yaml from this root and builds the Android debug APK.
+The Node/WebSocket multiplayer server is separate from the Android APK and must be deployed separately for online multiplayer.

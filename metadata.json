@@ -1,0 +1,6 @@
+{
+  "name": "Broadside",
+  "description": "Real-time online multiplayer naval skirmish arena with server-authoritative WebSocket combat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
