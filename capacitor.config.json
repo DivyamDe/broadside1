@@ -1,0 +1,8 @@
+{
+  "appId": "com.divyam.broadside",
+  "appName": "Broadside",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
